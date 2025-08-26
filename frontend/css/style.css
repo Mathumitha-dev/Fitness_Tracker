@@ -1,0 +1,22 @@
+:root {
+  --accent: #2b8aef;
+  --muted: #666;
+  --bg: #f7f9fc;
+}
+
+* { box-sizing: border-box; }
+body { font-family: "Segoe UI", Roboto, Arial; margin: 0; background: var(--bg); color: #222; }
+header { background: #fff; padding: 16px 24px; display:flex; align-items:center; justify-content:space-between; box-shadow: 0 1px 6px rgba(0,0,0,0.06); }
+.logo { font-weight:700; font-size:18px; color:var(--accent); }
+nav a { margin-left: 18px; text-decoration: none; color: var(--muted); font-weight:600; }
+.container { max-width: 980px; margin: 28px auto; padding: 0 16px; }
+h1,h2,h3 { color: #111; }
+.card { background: #fff; padding: 18px; border-radius: 10px; margin-bottom: 16px; box-shadow: 0 6px 18px rgba(34,34,34,0.03); }
+input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="date"], textarea {
+  width: 100%; padding: 10px 12px; margin: 8px 0; border: 1px solid #e6e9ee; border-radius: 8px;
+}
+.btn { background: var(--accent); color: #fff; padding: 10px 16px; border: none; border-radius:8px; cursor:pointer; font-weight:600; }
+.btn-outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); padding: 8px 14px; border-radius:8px; }
+.cta { margin-top: 20px; }
+ul { padding-left: 18px; }
+.tips ul { margin: 0; }
