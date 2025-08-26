@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Dashboard - Fitness Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <div class="logo">🏃 Fitness Tracker</div>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="friends.html">Friends</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 id="welcome">Welcome</h2>
+
+    <section class="card">
+      <h3>Add Fitness Data</h3>
+      <form id="fitnessForm">
+        <input type="date" id="date"><br>
+        <input type="number" id="steps" placeholder="Steps" required><br>
+        <input type="number" id="calories" placeholder="Calories" required><br>
+        <input type="number" id="workout" placeholder="Workout Minutes" required><br>
+        <button type="submit" class="btn">Save</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h3>Your Steps Over Time</h3>
+      <canvas id="progressChart" height="120"></canvas>
+    </section>
+
+    <section class="card tips">
+      <h3>Tips</h3>
+      <ul>
+        <li>Drink water regularly — stay hydrated.</li>
+        <li>Take small walks if you are sedentary for long periods.</li>
+        <li>Balance cardio and strength training for best results.</li>
+        <li>Aim for consistent daily steps — small wins add up.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
